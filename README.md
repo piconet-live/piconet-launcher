@@ -1,5 +1,10 @@
 # piconet-launcher
 
+> **Piconet has moved to [piconet-live/piconet-native](https://github.com/piconet-live/piconet-native).**
+> From 0.7.0 the launcher is gone: Piconet is one program, and its source and releases are there. The 0.7.0 release
+> here is only how a 0.6.5 launcher finds its update; later versions are published in piconet-native alone. This
+> repository holds the launcher up to 0.6.5 and is no longer developed.
+
 [![CI](https://github.com/piconet-live/piconet-launcher/actions/workflows/ci.yml/badge.svg)](https://github.com/piconet-live/piconet-launcher/actions/workflows/ci.yml)
 
 The Piconet launcher: the program a player opens to play F-Zero GX online or alone, to watch and keep replays and
